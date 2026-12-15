@@ -138,7 +138,7 @@ To get the required credentials for CircuitVerse (`IDP_SSO_URL` and `IDP_FINGERP
 
 ### Step 3: Configure CircuitVerse
 
-1. Create a `.env` file and add the following credentials obtained from configuring Okta:
+1. Create a `.env` file and add the following credentials obtained from configuring Keycloak:
    - `IDP_SSO_URL=<sso-idp-url>`
    - `IDP_FINGERPRINT=<sso-idp-fingerprint-certificate>`
 
