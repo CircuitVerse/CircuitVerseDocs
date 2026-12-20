@@ -49,7 +49,7 @@ And get detailed results!
 
 ### Understanding the TB Input and TB Output
 
-TB Input
+### TB Input
 
 The TB Input element is used to provide predefined input values to a circuit during simulation testing. It allows users to test a circuit with multiple input combinations without manually changing the input values for each test case.
 
@@ -88,7 +88,7 @@ Important Notes
 - The corresponding TB Output must have the same TestBench Name.
 - The number and order of generated pins depend on the signal definitions in the test data.
 
-TB Output
+### TB Output
 
 The TB Output element is used to compare the actual output signals of a circuit with the expected output values stored in the associated TB Input element.
 

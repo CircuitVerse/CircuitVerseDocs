@@ -444,7 +444,6 @@ The Force Gate is available under the Misc category in the CircuitVerse simulato
 Functionality
 
 The Force Gate consists of two input pins and one output pin:
-
 - First Input: Acts as the fallback source when the second input is undefined.
 - Second Input: Has priority and supplies the output whenever it contains a defined value.
 - Output: Carries the value selected according to the input priority.
@@ -452,11 +451,9 @@ The Force Gate consists of two input pins and one output pin:
 During simulation, the Force Gate checks the second input first. If a defined value is available, it is forwarded directly to the output. Otherwise, the element uses the value of the first input.
 
 If neither input contains a defined value, the output remains undefined.
-
 Truth Table
 
 The following truth table illustrates the behaviour of the Force Gate for single-bit inputs.
-
 First Input| Second Input| Output
 0          | 0           | 0
 0          | 1           | 1
@@ -471,7 +468,6 @@ Undefined  | Undefined| Undefined
 Note: Undefined represents an input that has no assigned value in the simulator. It is different from a valid logic LOW ("0").
 
 How to Use
-
 1. Open the CircuitVerse simulator and create a new circuit.
 2. Locate the Force Gate under the Misc category.
 3. Drag the element into the circuit workspace.
@@ -481,9 +477,7 @@ How to Use
 7. Run the simulation and change the input signals to observe the selection behaviour.
 
 Example: Using a TriState Buffer
-
 A TriState Buffer connected to the second input provides a practical way to observe the Force Gate's priority mechanism.
-
 - When the TriState Buffer is enabled, its output is forwarded to the Force Gate's output.
 - When the TriState Buffer is disabled, its output becomes undefined, and the Force Gate uses the first input instead.
 
@@ -492,7 +486,6 @@ This example demonstrates how the Force Gate selects between two signals based o
 Properties
 
 The Force Gate supports the following configurable properties:
-
 - Direction: Changes the orientation of the element in the circuit.
 - BitWidth: Specifies the number of bits handled by the input and output pins.
 - Delay: Sets the propagation delay of the element during simulation.
@@ -500,11 +493,9 @@ The Force Gate supports the following configurable properties:
 - Label Direction: Controls the position of the label relative to the element.
 
 Multi-Bit Signal Handling
-
 The Force Gate supports multi-bit signals through its configurable BitWidth property.
 
 When an input contains multiple bits, the selected input value is forwarded as a complete signal. The element does not independently select or combine individual bits from the two inputs.
-
 All three pins use the configured bit width, ensuring consistent signal widths across the element.
 
 ## Tunnel
