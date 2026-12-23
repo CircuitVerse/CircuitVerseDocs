@@ -12,6 +12,7 @@ slug : /
   height="330px"
   src="https://circuitverse.org/simulator/embed/701"
   id="projectPreview"
+  title="CircuitVerse simulator preview"
   scrolling="no"
   webkitAllowFullScreen
   mozAllowFullScreen
@@ -20,48 +21,40 @@ slug : /
   {" "}
 </iframe>
 
-Inspired by Logisim, CircuitVerse is an open-source educational tool for designing and visualizing digital logic circuit simulations in the cloud. Users, including educators, students, electronic engineers, and hobbyists, can play with digital circuit simulations from their browsers for exploring different “what-if” scenarios. As required, a user can share their creations using unique circuit URLs, or fork different contributions of the CircuitVerse community to yield their curiosity. Figure 1 shares a screenshot of a ripple carry adder simulation built using CircuitVerse.
+Inspired by Logisim, CircuitVerse is an open-source educational tool for designing and visualizing digital logic circuit simulations in the cloud. Educators, students, electronics engineers, and hobbyists can experiment with digital circuit simulations from their browsers to explore different "what-if" scenarios. Users can share their creations with unique circuit URLs, or fork contributions from the CircuitVerse community to satisfy their curiosity. Figure 1.1 shows a screenshot of a ripple carry adder simulation built using CircuitVerse.
 
-![](/img/img_chapter1/1.1.png)
+![Ripple carry adder simulation built using CircuitVerse](/img/img_chapter1/1.1.png)
 
-<div align="center">
-  <em>Figure 1.1: Ripple Carry Adder simulation built using CircuitVerse</em>
-</div>
+*Figure 1.1: Ripple carry adder simulation built using CircuitVerse*
 
-Developed for educators by educators, the CircuitVerse platform delivers a high-quality learning experience in a scalable way. Educators can manage, track, and achieve their classroom learning goals in a single, powerful solution. They can create and manage different student groups, post different assignments, define submission deadlines and add or export grades (refer Figure 2). Using the CircuitVerse Chrome extension, educators can embed live circuits in their Google Slides and demonstrate concepts without navigating across different tabs. Alternatively, they can also export images or embed iframes within their webpages.
+## Classroom Management
 
-![](/img/img_chapter1/1.2.png)
+Developed for educators by educators, the CircuitVerse platform delivers a high-quality learning experience at scale. Educators can manage, track, and achieve their classroom learning goals in a single solution. They can create and manage student groups, post assignments, define submission deadlines, and add or export grades (Figure 1.2).
 
-<div align="center">
-  <em>
-    Figure 1.2: Educators can manage, track, and achieve their classroom
-    learning goals using CircuitVerse platform
-  </em>
-</div>
+![CircuitVerse classroom management dashboard showing student groups, assignments, deadlines and grades](/img/img_chapter1/1.2.png)
+
+*Figure 1.2: Educators can manage, track, and achieve their classroom learning goals using the CircuitVerse platform*
+
+Using the CircuitVerse Chrome extension, educators can embed live circuits in their Google Slides and demonstrate concepts without navigating across tabs. They can also export images or embed iframes within their web pages.
+
+## Community & Collaboration
 
 As the CircuitVerse community grows, educators and students can join the online forums to share ideas, questions, and resources related to teaching and learning digital logic design using CircuitVerse.
 
-![](/img/img_chapter1/1.3.png)
+![CircuitVerse forum where members share ideas, questions and resources about digital logic design](/img/img_chapter1/1.3.png)
 
-<div align="center">
-  <em>
-    Figure 1.3: Connect and collaborate on CircuitVerse Forum for sharing ideas,
-    questions, and resources related to teaching and learning digital logic
-    design
-  </em>
-</div>
+*Figure 1.3: Connect and collaborate on the CircuitVerse Forum for sharing ideas, questions, and resources related to teaching and learning digital logic design*
 
 Watch the video below for a quick demonstration of the CircuitVerse platform.
 
-<div>
-  <iframe
-    width="500px"
-    height="400px"
-    src="https://www.youtube.com/embed/3Df-2Cn_80A"
-    frameborder="0"
-    scrolling="no"
-    webkitAllowFullScreen
-    mozAllowFullScreen
-    allowFullScreen
-  ></iframe>
-</div>
+<iframe
+  width="100%"
+  height="400px"
+  src="https://www.youtube.com/embed/3Df-2Cn_80A"
+  title="CircuitVerse platform demo video"
+  frameborder="0"
+  scrolling="no"
+  webkitAllowFullScreen
+  mozAllowFullScreen
+  allowFullScreen
+></iframe>
